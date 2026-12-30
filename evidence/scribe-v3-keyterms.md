@@ -49,7 +49,7 @@ score (`devx`) and added a check for keyterms that appear without being spoken.
 ## Reading
 
 - The model and the names list are the two levers: v2 with five terms to v3 with 44 names is 34.1% to
-  15.4%. The names list is the app's own `CleanupPrompt.names`, written before these texts existed.
+  15.4%. The names list is the app's own `CleanupPrompt.names` (44 at the time), written before these texts existed.
 - The names did not crowd out terms they did not list, and added no spurious terms, although most of the 44
   names are unspoken in any given clip (clip 01 speaks none, clip 05 two). Scribe v2 improved too with 75
   terms (34.1% to 19.6%). The README's earlier crowding measurements were on Whisper and an earlier Scribe v2
