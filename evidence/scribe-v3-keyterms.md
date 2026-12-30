@@ -49,7 +49,7 @@ score (`devx`) and added a check for keyterms that appear without being spoken.
 ## Reading
 
 - The model and the names list are the two levers: v2 with five terms to v3 with 44 names is 34.1% to
-  15.4%. The names list is the app's own `CleanupPrompt.names`, written before these texts existed.
+  15.4%. The names list is the app's own `CleanupPrompt.names` (44 at the time), written before these texts existed.
 - The names did not crowd out terms they did not list, and added no spurious terms, although most of the 44
   names are unspoken in any given clip (clip 01 speaks none, clip 05 two). Scribe v2 improved too with 75
   terms (34.1% to 19.6%). The README's earlier crowding measurements were on Whisper and an earlier Scribe v2
@@ -63,7 +63,8 @@ score (`devx`) and added a check for keyterms that appear without being spoken.
   it was no faster.
 - Production path, same clips, one run: `PipelineConfiguration` and `TranscriptionClient` with the user's
   settings sent `scribe_v3` and 48 keyterms (5 glossary terms and 43 names) and scored 16.0% WER, 40 of 45
-  terms. The `prod` variant of the bench reproduces that term list.
+  terms. The `prod` variant of the bench reproduced that term list; it sends two names fewer since the
+  built-in list went from 44 names to 42.
 
 ## Limits
 

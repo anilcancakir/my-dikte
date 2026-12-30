@@ -34,7 +34,7 @@ enum CleanupPrompt {
 
     /// His own projects, which he always writes in lowercase.
     private static let projects: [String] = [
-        "uptizm", "kodizm", "fluttersdk", "magic", "wind", "carocean", "watchools", "depools", "myco",
+        "uptizm", "kodizm", "fluttersdk", "magic", "wind", "carocean", "myco",
     ]
 
     private static let appName = "MyDikte"
