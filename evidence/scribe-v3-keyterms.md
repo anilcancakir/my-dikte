@@ -63,7 +63,8 @@ score (`devx`) and added a check for keyterms that appear without being spoken.
   it was no faster.
 - Production path, same clips, one run: `PipelineConfiguration` and `TranscriptionClient` with the user's
   settings sent `scribe_v3` and 48 keyterms (5 glossary terms and 43 names) and scored 16.0% WER, 40 of 45
-  terms. The `prod` variant of the bench reproduces that term list.
+  terms. The `prod` variant of the bench reproduced that term list; it sends two names fewer since the
+  built-in list went from 44 names to 42.
 
 ## Limits
 

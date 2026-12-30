@@ -206,7 +206,7 @@ All from this machine, all reproducible from the log and the evidence files.
 - **Scribe v3 with the app's own names as keyterms cut word errors from 34% to 15%.** Five recordings of
   this user's voice over AirPods (8 to 21 s each, three runs per setting, 2026-11-23): Scribe v2 with
   the five-term glossary this machine had scored 34.1%, Scribe v3 with the same glossary 22.5%, and
-  Scribe v3 with the 44 names from the cleanup prompt alone 15.4% (the request the app now sends,
+  Scribe v3 with the 44 names the cleanup prompt then held alone 15.4% (the request the app sent then,
   glossary plus names, scored 16.0% in one run). The names crowded nothing out here:
   terms they did not list were recognised more often (84% against 69% for v3 with no keyterms), and no
   keyterm showed up in a transcript where it was not spoken. Generic developer words on top did not
